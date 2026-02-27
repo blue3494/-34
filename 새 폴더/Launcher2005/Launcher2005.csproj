@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--Project was exported from assembly: C:\Users\Administrator\Downloads\2005 싱카 필요한것들\Launcher2005.exe-->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{26073D4A-7A83-4F74-9509-0B6432693DCE}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>Launcher</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <ApplicationVersion>1.0.0.0</ApplicationVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="Set_Data\config.cs" />
+    <Compile Include="Set_Data\FileName.cs" />
+    <Compile Include="Set_Data\StartingLoad_ALL.cs" />
+    <Compile Include="Set_Data\SetGameData.cs" />
+    <Compile Include="Set_Data\SetMyRoom.cs" />
+    <Compile Include="Set_Data\SetRider.cs" />
+    <Compile Include="Set_Data\SetRiderItem.cs" />
+    <Compile Include="Set_Data\Set_ETC.cs" />
+    <Compile Include="RiderData\Emblem.cs" />
+    <Compile Include="RiderData\RiderSchool.cs" />
+    <Compile Include="RiderData\NewRider.cs" />
+    <Compile Include="KartRider_TrackName\TrackName.cs" />
+    <Compile Include="KartRider_PacketName\PacketName.cs" />
+    <Compile Include="KartSpec\KartSpec_kr.cs" />
+    <Compile Include="KartPlant\Plant_Engine.cs" />
+    <Compile Include="KartPlant\Plant_Handlebar.cs" />
+    <Compile Include="KartPlant\Plant_Kits.cs" />
+    <Compile Include="KartPlant\Plant_Wheel.cs" />
+    <Compile Include="ExcData\EquipTuningReset.cs" />
+    <Compile Include="ExcData\PlantKits_EquipTuning.cs" />
+    <Compile Include="ExcData\PlantWheel_EquipTuning.cs" />
+    <Compile Include="ExcData\PlantHandlebar_EquipTuning.cs" />
+    <Compile Include="ExcData\PlantEngine_EquipTuning.cs" />
+    <Compile Include="ExcData\PlantDataReset.cs" />
+    <Compile Include="ExcData\PlantSpec.cs" />
+    <Compile Include="ExcData\PlantCheck.cs" />
+    <Compile Include="ExcData\TuneCheck.cs" />
+    <Compile Include="ExcData\SpeedType.cs" />
+    <Compile Include="ExcData\KartExcData.cs" />
+    <Compile Include="ExcData\TuneSpec.cs" />
+    <Compile Include="KartRider\GameDataReset.cs" />
+    <Compile Include="KartRider\GameType.cs" />
+    <Compile Include="KartRider\FlyingPet.cs" />
+    <Compile Include="KartRider\Kart.cs" />
+    <Compile Include="KartRider\StartGameData.cs" />
+    <Compile Include="KartRider\LauncherSystem.cs" />
+    <Compile Include="KartRider\GameSupport.cs" />
+    <Compile Include="KartRider\RouterListener.cs" />
+    <Compile Include="KartRider\Program.cs" />
+    <Compile Include="KartRider\SessionGroup.cs" />
+    <Compile Include="KartRider\ClientSession.cs" />
+    <Compile Include="KartRider\Common\Network\SocketInfo.cs" />
+    <Compile Include="KartRider\Common\Network\Session.cs" />
+    <Compile Include="KartRider\Common\Security\KRCrypto.cs" />
+    <Compile Include="KartRider\Common\Security\KREncodedBlock.cs" />
+    <Compile Include="KartRider\Common\Security\KRPacketCrypto.cs" />
+    <Compile Include="KartRider\Common\Utilities\Adler32Helper.cs" />
+    <Compile Include="KartRider\Common\Utilities\ByteArraySegment.cs" />
+    <Compile Include="KartRider\Common\Utilities\HexEncoding.cs" />
+    <Compile Include="KartRider\Common\Utilities\LockFreeQueue`1.cs" />
+    <Compile Include="KartRider\Common\Utilities\NativeMethods.cs" />
+    <Compile Include="KartRider\IO\CryptoConstants.cs" />
+    <Compile Include="KartRider\IO\InPacket.cs" />
+    <Compile Include="KartRider\IO\OutPacket.cs" />
+    <Compile Include="KartRider\IO\PacketBase.cs" />
+    <Compile Include="KartRider\IO\PacketReadException.cs" />
+    <Compile Include="KartNew\Utilities\TimeUtil.cs" />
+    <Compile Include="AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
